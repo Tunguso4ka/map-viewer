@@ -216,8 +216,8 @@
       "name": "CLF Raid",
       "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/clf_raid_shivas-0.webp",
       "position": {
-        "x": 96,
-        "y": 96
+        "x": 97,
+        "y": 97
       },
       "offset": {
         "x": -1,
@@ -228,24 +228,24 @@
       "name": "Panic Room Hold (50%)",
       "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/panic_room_hold-0.webp",
       "position": {
-        "x": 95,
-        "y": 96
+        "x": 96,
+        "y": 97
       }
     },
     {
       "name": "LZ2 South Caves (30%)",
       "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/builtup_lz2-south-caves-0.webp",
       "position": {
-        "x": 3,
-        "y": 49
+        "x": 4,
+        "y": 50
       }
     },
     {
       "name": "Together Surv Spawn (20%)",
       "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/surv_spawn_church-0.webp",
       "position": {
-        "x": 113,
-        "y": 30
+        "x": 114,
+        "y": 31
       }
     }
   ]
