@@ -1,328 +1,328 @@
 {
-  "size": {
-    "x": 5600,
-    "y": 7104
-  },
-  "dimensions": {
-    "x": 6,
-    "y": 7
-  },
-  "format": "webp",
-  "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Maps-1024/LV-624",
-  "labels": [
-    {
-      "name": "Undeground Lake",
-      "size": 12,
-      "position": {
-        "x": 66,
-        "y": 21
-      }
+    "size": {
+        "x": 5600,
+        "y": 7104
     },
-    {
-      "name": "Western Caves",
-      "size": 12,
-      "position": {
-        "x": 16,
-        "y": 62
-      }
-    },
-    {
-      "name": "Central Caves",
-      "size": 12,
-      "position": {
-        "x": 69,
-        "y": 62
-      }
-    },
-    {
-      "name": "Eastern Caves",
-      "size": 12,
-      "position": {
-        "x": 133,
-        "y": 62
-      }
-    },
-    {
-      "name": "Western Barrens",
-      "size": 12,
-      "position": {
-        "x": 16,
-        "y": 131
-      }
-    },
-    {
-      "name": "Cargo Containers",
-      "size": 6,
-      "position": {
-        "x": 100,
-        "y": 103
-      }
-    },
-    {
-      "name": "Sand Temple",
-      "size": 8,
-      "position": {
-        "x": 138,
-        "y": 101
-      }
-    },
-    {
-      "name": "LZ1",
-      "size": 12,
-      "position": {
-        "x": 148,
-        "y": 191
-      }
-    },
-    {
-      "name": "LZ2",
-      "size": 12,
-      "position": {
-        "x": 30,
-        "y": 185
-      }
-    },
-    {
-      "name": "Medbay",
-      "size": 6,
-      "position": {
-        "x": 75,
-        "y": 150
-      }
-    },
-    {
-      "name": "Hydro",
-      "size": 6,
-      "position": {
-        "x": 94,
-        "y": 150
-      }
-    },
-    {
-      "name": "Fitness",
-      "size": 6,
-      "position": {
-        "x": 89,
-        "y": 166
-      }
-    },
-    {
-      "name": "Research",
-      "size": 6,
-      "position": {
-        "x": 71,
-        "y": 166
-      }
-    },
-    {
-      "name": "Cargo Storage",
-      "size": 6,
-      "position": {
-        "x": 128,
-        "y": 168
-      }
-    },
-    {
-      "name": "Nexus",
-      "size": 8,
-      "position": {
-        "x": 114,
-        "y": 191
-      }
-    },
-    {
-      "name": "Robotics",
-      "size": 6,
-      "position": {
-        "x": 49,
-        "y": 173
-      }
-    },
-    {
-      "name": "Corporate Dome",
-      "size": 6,
-      "position": {
-        "x": 46,
-        "y": 196
-      }
-    },
-    {
-      "name": "Atmos",
-      "size": 6,
-      "position": {
-        "x": 83,
-        "y": 196
-      }
-    },
-    {
-      "name": "Comms Relay",
-      "size": 6,
-      "position": {
-        "x": 66,
-        "y": 206
-      }
-    },
-    {
-      "name": "Power Plant",
-      "size": 6,
-      "position": {
-        "x": 83,
-        "y": 209
-      }
-    },
-    {
-      "name": "Secure Storage",
-      "size": 6,
-      "position": {
-        "x": 25,
-        "y": 210
-      }
-    }
-  ],
-  "inserts": [
-    {
-      "name": "Armory (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/armory_extra-0.webp",
-      "position": {
-        "x": 99,
-        "y": 199
-      }
-    },
-    {
-      "name": "Bridge East (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/bridge_east-0.webp",
-      "position": {
-        "x": 77,
-        "y": 138
-      }
-    },
-    {
-      "name": "Cargo Special Mines (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/cargospecial_mines-0.webp",
-      "position": {
-        "x": 153,
-        "y": 158
-      }
-    },
-    {
-      "name": "Cargo Special Weapons (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/cargospecial_weapons-0.webp",
-      "position": {
-        "x": 146,
-        "y": 158
-      }
-    },
-    {
-      "name": "Cargo Special Gear (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/cargospecial_gear-0.webp",
-      "position": {
-        "x": 148,
-        "y": 163
-      }
-    },
-    {
-      "name": "Central Caves (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/centralcaves_T-0.webp",
-      "position": {
-        "x": 73,
-        "y": 96
-      }
-    },
-    {
-      "name": "CLF ship",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/clf_ship-0.webp",
-      "position": {
+    "dimensions": {
         "x": 6,
-        "y": 150
-      }
+        "y": 7
     },
-    {
-      "name": "Corporate Dome (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/corporate_dome-0.webp",
-      "position": {
-        "x": 44,
-        "y": 205
-      },
-      "offset": {
-        "x": 2,
-        "y": -3
-      }
-    },
-    {
-      "name": "Gym (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/gym_alternate-0.webp",
-      "position": {
-        "x": 85,
-        "y": 173
-      },
-      "offset": {
-        "x": 1,
-        "y": 0
-      }
-    },
-    {
-      "name": "Hydro Destroyed (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/hydro_destroyed-0.webp",
-      "position": {
-        "x": 89,
-        "y": 155
-      }
-    },
-    {
-      "name": "Medbay (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/medbay_destroyed-0.webp",
-      "position": {
-        "x": 71,
-        "y": 157
-      },
-      "offset": {
-        "x": 2,
-        "y": -2
-      }
-    },
-    {
-      "name": "Nexus Barricaded (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/nexuscenter_barricaded-0.webp",
-      "position": {
-        "x": 110,
-        "y": 197
-      }
-    },
-    {
-      "name": "Sand Temple intact/flooded (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/maintemple_intact-0.webp",
-      "position": {
-        "x": 128,
-        "y": 115
-      },
-      "offset": {
-        "x": 0,
-        "y": 10
-      }
-    },
-    {
-      "name": "Sandtemple Jungle (25%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/sandtemple-jungle-0.webp",
-      "position": {
-        "x": 2,
-        "y": 218
-      }
-    },
-    {
-      "name": "Sandtemple LZ1 (25%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/sandtemple-se-0.webp",
-      "position": {
-        "x": 158,
-        "y": 218
-      }
-    },
-    {
-      "name": "Together Surv Spawn (50%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/surv_spawn_powerplant-0.webp",
-      "position": {
-        "x": 85,
-        "y": 208
-      }
-    }
-  ]
+    "format": "webp",
+    "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Maps-1024/LV-624",
+    "labels": [
+        {
+            "name": "Robotics",
+            "size": 4,
+            "position": {
+                "x": 48.5,
+                "y": 175.3
+            }
+        },
+        {
+            "name": "Underground Lake",
+            "size": 4,
+            "position": {
+                "x": 75.5,
+                "y": 24.3
+            }
+        },
+        {
+            "name": "Central Caves",
+            "size": 4,
+            "position": {
+                "x": 76.5,
+                "y": 68.3
+            }
+        },
+        {
+            "name": "Western Caves",
+            "size": 4,
+            "position": {
+                "x": 21.5,
+                "y": 65.3
+            }
+        },
+        {
+            "name": "Western Barrens",
+            "size": 4,
+            "position": {
+                "x": 19.5,
+                "y": 128.3
+            }
+        },
+        {
+            "name": "Cargo Containers",
+            "size": 4,
+            "position": {
+                "x": 101.5,
+                "y": 106.3
+            }
+        },
+        {
+            "name": "Sand Temple",
+            "size": 4,
+            "position": {
+                "x": 140.5,
+                "y": 103.3
+            }
+        },
+        {
+            "name": "Eastern Caves",
+            "size": 4,
+            "position": {
+                "x": 141.5,
+                "y": 63.3
+            }
+        },
+        {
+            "name": "Hydro",
+            "size": 4,
+            "position": {
+                "x": 94.5,
+                "y": 151.3
+            }
+        },
+        {
+            "name": "Medbay",
+            "size": 4,
+            "position": {
+                "x": 74.5,
+                "y": 152.3
+            }
+        },
+        {
+            "name": "Research",
+            "size": 4,
+            "position": {
+                "x": 70.5,
+                "y": 168.3
+            }
+        },
+        {
+            "name": "Fitness",
+            "size": 4,
+            "position": {
+                "x": 88.5,
+                "y": 169.3
+            }
+        },
+        {
+            "name": "Nexus",
+            "size": 4,
+            "position": {
+                "x": 114.5,
+                "y": 193.3
+            }
+        },
+        {
+            "name": "LZ1",
+            "size": 6,
+            "position": {
+                "x": 149.5,
+                "y": 193.7
+            }
+        },
+        {
+            "name": "Cargo Storage",
+            "size": 4,
+            "position": {
+                "x": 129.5,
+                "y": 171.3
+            }
+        },
+        {
+            "name": "Atmos",
+            "size": 4,
+            "position": {
+                "x": 83.5,
+                "y": 199.3
+            }
+        },
+        {
+            "name": "Power Plant",
+            "size": 4,
+            "position": {
+                "x": 82.5,
+                "y": 212.3
+            }
+        },
+        {
+            "name": "Comms Relay",
+            "size": 4,
+            "position": {
+                "x": 66.5,
+                "y": 206.3
+            }
+        },
+        {
+            "name": "Secure Storage",
+            "size": 4,
+            "position": {
+                "x": 26.5,
+                "y": 213.3
+            }
+        },
+        {
+            "name": "Corporate Dome",
+            "size": 4,
+            "position": {
+                "x": 46.5,
+                "y": 198.3
+            }
+        },
+        {
+            "name": "LZ2",
+            "size": 6,
+            "position": {
+                "x": 32.5,
+                "y": 186.7
+            }
+        }
+    ],
+    "inserts": [
+        {
+            "name": "Armory (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/armory_extra-0.webp",
+            "position": {
+                "x": 99,
+                "y": 199
+            }
+        },
+        {
+            "name": "Bridge East (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/bridge_east-0.webp",
+            "position": {
+                "x": 77,
+                "y": 138
+            }
+        },
+        {
+            "name": "Cargo Special Mines (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/cargospecial_mines-0.webp",
+            "position": {
+                "x": 153,
+                "y": 158
+            }
+        },
+        {
+            "name": "Cargo Special Weapons (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/cargospecial_weapons-0.webp",
+            "position": {
+                "x": 146,
+                "y": 158
+            }
+        },
+        {
+            "name": "Cargo Special Gear (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/cargospecial_gear-0.webp",
+            "position": {
+                "x": 148,
+                "y": 163
+            }
+        },
+        {
+            "name": "Central Caves (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/centralcaves_T-0.webp",
+            "position": {
+                "x": 73,
+                "y": 96
+            }
+        },
+        {
+            "name": "CLF ship",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/clf_ship-0.webp",
+            "position": {
+                "x": 6,
+                "y": 150
+            }
+        },
+        {
+            "name": "Corporate Dome (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/corporate_dome-0.webp",
+            "position": {
+                "x": 44,
+                "y": 205
+            },
+            "offset": {
+                "x": 2,
+                "y": -3
+            }
+        },
+        {
+            "name": "Gym (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/gym_alternate-0.webp",
+            "position": {
+                "x": 85,
+                "y": 173
+            },
+            "offset": {
+                "x": 1,
+                "y": 0
+            }
+        },
+        {
+            "name": "Hydro Destroyed (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/hydro_destroyed-0.webp",
+            "position": {
+                "x": 89,
+                "y": 155
+            }
+        },
+        {
+            "name": "Medbay (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/medbay_destroyed-0.webp",
+            "position": {
+                "x": 71,
+                "y": 157
+            },
+            "offset": {
+                "x": 2,
+                "y": -2
+            }
+        },
+        {
+            "name": "Nexus Barricaded (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/nexuscenter_barricaded-0.webp",
+            "position": {
+                "x": 110,
+                "y": 197
+            }
+        },
+        {
+            "name": "Sand Temple intact/flooded (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/maintemple_intact-0.webp",
+            "position": {
+                "x": 128,
+                "y": 115
+            },
+            "offset": {
+                "x": 0,
+                "y": 10
+            }
+        },
+        {
+            "name": "Sandtemple Jungle (25%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/sandtemple-jungle-0.webp",
+            "position": {
+                "x": 2,
+                "y": 218
+            }
+        },
+        {
+            "name": "Sandtemple LZ1 (25%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/sandtemple-se-0.webp",
+            "position": {
+                "x": 158,
+                "y": 218
+            }
+        },
+        {
+            "name": "Together Surv Spawn (50%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/LV624/surv_spawn_powerplant-0.webp",
+            "position": {
+                "x": 85,
+                "y": 208
+            }
+        }
+    ]
 }

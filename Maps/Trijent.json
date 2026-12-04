@@ -1,404 +1,412 @@
 {
-  "size": {
-    "x": 7840,
-    "y": 7424
-  },
-  "dimensions": {
-    "x": 8,
-    "y": 7
-  },
-  "format": "webp",
-  "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Maps-1024/Trijent",
-  "labels": [
-    {
-      "name": "LZ1",
-      "size": 12,
-      "position": {
-        "x": 29,
-        "y": 28
-      }
+    "size": {
+        "x": 7840,
+        "y": 7424
     },
-    {
-      "name": "LZ2",
-      "size": 12,
-      "position": {
-        "x": 16,
-        "y": 209
-      }
+    "dimensions": {
+        "x": 8,
+        "y": 7
     },
-    {
-      "name": "Administration",
-      "size": 8,
-      "position": {
-        "x": 50,
-        "y": 25
-      }
-    },
-    {
-      "name": "Hangar",
-      "size": 8,
-      "position": {
-        "x": 25,
-        "y": 59
-      }
-    },
-    {
-      "name": "Tech/Tool Storage",
-      "size": 6,
-      "position": {
-        "x": 44,
-        "y": 71
-      }
-    },
-    {
-      "name": "Cargo",
-      "size": 6,
-      "position": {
-        "x": 21,
-        "y": 81
-      }
-    },
-    {
-      "name": "Workshop",
-      "size": 6,
-      "position": {
-        "x": 19,
-        "y": 93
-      }
-    },
-    {
-      "name": "Disposals",
-      "size": 6,
-      "position": {
-        "x": 22,
-        "y": 107
-      }
-    },
-    {
-      "name": "Breakroom",
-      "size": 6,
-      "position": {
-        "x": 57,
-        "y": 107
-      }
-    },
-    {
-      "name": "Engineer Central",
-      "size": 6,
-      "position": {
-        "x": 66,
-        "y": 87
-      }
-    },
-    {
-      "name": "Hydro Dam",
-      "size": 8,
-      "position": {
-        "x": 113,
-        "y": 78
-      }
-    },
-    {
-      "name": "Marshal Office",
-      "size": 8,
-      "position": {
-        "x": 25,
-        "y": 140
-      }
-    },
-    {
-      "name": "Bar",
-      "size": 6,
-      "position": {
-        "x": 75,
-        "y": 129
-      }
-    },
-    {
-      "name": "T-Comms",
-      "size": 6,
-      "position": {
-        "x": 13,
-        "y": 171
-      }
-    },
-    {
-      "name": "Graveyard",
-      "size": 6,
-      "position": {
-        "x": 63,
-        "y": 162
-      }
-    },
-    {
-      "name": "Chapel",
-      "size": 6,
-      "position": {
-        "x": 46,
-        "y": 182
-      }
-    },
-    {
-      "name": "Hydroponics",
-      "size": 6,
-      "position": {
-        "x": 100,
-        "y": 179
-      }
-    },
-    {
-      "name": "Water Treatment",
-      "size": 8,
-      "position": {
-        "x": 103,
-        "y": 200
-      }
-    },
-    {
-      "name": "Loading bay",
-      "size": 8,
-      "position": {
-        "x": 41,
-        "y": 212
-      }
-    },
-    {
-      "name": "Eastern Laboratory",
-      "size": 8,
-      "position": {
-        "x": 166,
-        "y": 15
-      }
-    },
-    {
-      "name": "Excavation",
-      "size": 8,
-      "position": {
-        "x": 175,
-        "y": 78
-      }
-    },
-    {
-      "name": "Hospital",
-      "size": 12,
-      "position": {
-        "x": 144,
-        "y": 134
-      }
-    },
-    {
-      "name": "Eastern Filtration",
-      "size": 6,
-      "position": {
-        "x": 197,
-        "y": 134
-      }
-    },
-    {
-      "name": "Mess Hall",
-      "size": 8,
-      "position": {
-        "x": 185,
-        "y": 184
-      }
-    },
-    {
-      "name": "Dormitories",
-      "size": 6,
-      "position": {
-        "x": 182,
-        "y": 212
-      }
-    },
-    {
-      "name": "Workshop",
-      "size": 6,
-      "position": {
-        "x": 216,
-        "y": 206
-      }
-    }
-  ],
-  "inserts": [
-    {
-      "name": "Admin Fight (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/admin_fight-0.webp",
-      "position": {
-        "x": 64,
-        "y": 30
-      }
-    },
-    {
-      "name": "Pristine/battle Armory (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/pristine-0.webp",
-      "position": {
-        "x": 49,
-        "y": 152
-      }
-    },
-    {
-      "name": "Cave in Engineering (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/cave_in_engineering-0.webp",
-      "position": {
-        "x": 86,
-        "y": 118
-      }
-    },
-    {
-      "name": "CLF Pods (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/clfpods-0.webp",
-      "position": {
-        "x": 116,
-        "y": 119
-      },
-      "offset": {
-        "x": 0,
-        "y": 29
-      }
-    },
-    {
-      "name": "CMB dead engi (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/cmb_engi-0.webp",
-      "position": {
-        "x": 85,
-        "y": 76
-      }
-    },
-    {
-      "name": "Crashlanding SPP Alt (40%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/crashlanding-spp-alt-0.webp",
-      "position": {
-        "x": 159,
-        "y": 164
-      },
-      "offset": {
-        "x": 0,
-        "y": 26
-      }
-    },
-    {
-      "name": "Crashlanding SPP Bar (40%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/crashlanding-spp-bar-0.webp",
-      "position": {
-        "x": 69,
-        "y": 120
-      },
-      "offset": {
-        "x": 0,
-        "y": 35
-      }
-    },
-    {
-      "name": "Engineer Central Repaired (70%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/engi_central_repaired-0.webp",
-      "position": {
-        "x": 70,
-        "y": 90
-      }
-    },
-    {
-      "name": "Green River New Bridge (25%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/green_river_new_bridge-0.webp",
-      "position": {
-        "x": 183,
-        "y": 110
-      }
-    },
-    {
-      "name": "Hold Genwest (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/hold_genwest-0.webp",
-      "position": {
-        "x": 103,
-        "y": 88
-      }
-    },
-    {
-      "name": "Hydro Breakroom Hold (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/hydro_breakroom_hold-0.webp",
-      "position": {
-        "x": 105,
-        "y": 166
-      }
-    },
-    {
-      "name": "Loader dude (25%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/loaderdude-0.webp",
-      "position": {
-        "x": 97,
-        "y": 13
-      }
-    },
-    {
-      "name": "Metal Geneast (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/metal_geneast-0.webp",
-      "position": {
-        "x": 139,
-        "y": 83
-      }
-    },
-    {
-      "name": "Minievac West Research (20%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/minievac_westresearch-0.webp",
-      "position": {
-        "x": 124,
-        "y": 37
-      }
-    },
-    {
-      "name": "Purple River New Bridge (25%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/purple_river_new_bridge-0.webp",
-      "position": {
-        "x": 131,
-        "y": 170
-      }
-    },
-    {
-      "name": "Sensor Hold (50%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/sensorhold-0.webp",
-      "position": {
-        "x": 199,
-        "y": 91
-      }
-    },
-    {
-      "name": "Ship Gone (15%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/ship_gone-0.webp",
-      "position": {
-        "x": 21,
-        "y": 68
-      }
-    },
-    {
-      "name": "Civ/Corp Hold Southbridge (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/corphold-0.webp",
-      "position": {
-        "x": 152,
-        "y": 118
-      }
-    },
-    {
-      "name": "Together Surv Spawn (25%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/surv_spawn_bar-0.webp",
-      "position": {
-        "x": 72,
-        "y": 136
-      }
-    },
-    {
-      "name": "Temple Intact (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/temple_intact-0.webp",
-      "position": {
-        "x": 217,
-        "y": 94
-      }
-    },
-    {
-      "name": "Gear/Guns workshop (10%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/gear-0.webp",
-      "position": {
-        "x": 21,
-        "y": 92
-      }
-    }
-  ]
+    "format": "webp",
+    "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Maps-1024/Trijent",
+    "labels": [
+        {
+            "name": "LZ1",
+            "size": 6,
+            "position": {
+                "x": 33.5,
+                "y": 27.7
+            }
+        },
+        {
+            "name": "Administration",
+            "size": 4,
+            "position": {
+                "x": 56.5,
+                "y": 23.3
+            }
+        },
+        {
+            "name": "Hangar",
+            "size": 4,
+            "position": {
+                "x": 29.5,
+                "y": 60.3
+            }
+        },
+        {
+            "name": "Tech/Tool Storage",
+            "size": 4,
+            "position": {
+                "x": 49.5,
+                "y": 65.3
+            }
+        },
+        {
+            "name": "Cargo",
+            "size": 4,
+            "position": {
+                "x": 23.5,
+                "y": 80.3
+            }
+        },
+        {
+            "name": "Western Workshop",
+            "size": 4,
+            "position": {
+                "x": 17.5,
+                "y": 93.3
+            }
+        },
+        {
+            "name": "Disposals",
+            "size": 4,
+            "position": {
+                "x": 19.5,
+                "y": 105.3
+            }
+        },
+        {
+            "name": "Breakroom",
+            "size": 4,
+            "position": {
+                "x": 58.5,
+                "y": 105.3
+            }
+        },
+        {
+            "name": "Engineer Central",
+            "size": 4,
+            "position": {
+                "x": 67.5,
+                "y": 88.3
+            }
+        },
+        {
+            "name": "Marshal Office",
+            "size": 4,
+            "position": {
+                "x": 30.5,
+                "y": 144.3
+            }
+        },
+        {
+            "name": "T-Comms",
+            "size": 4,
+            "position": {
+                "x": 18.5,
+                "y": 175.3
+            }
+        },
+        {
+            "name": "LZ2",
+            "size": 6,
+            "position": {
+                "x": 20.5,
+                "y": 207.7
+            }
+        },
+        {
+            "name": "Chapel",
+            "size": 4,
+            "position": {
+                "x": 47.5,
+                "y": 182.3
+            }
+        },
+        {
+            "name": "Loading Bay",
+            "size": 4,
+            "position": {
+                "x": 44.5,
+                "y": 212.3
+            }
+        },
+        {
+            "name": "Hydroponics",
+            "size": 4,
+            "position": {
+                "x": 101.5,
+                "y": 179.3
+            }
+        },
+        {
+            "name": "Water Treatment Plant",
+            "size": 4,
+            "position": {
+                "x": 98.5,
+                "y": 201.3
+            }
+        },
+        {
+            "name": "Graveyard",
+            "size": 4,
+            "position": {
+                "x": 64.5,
+                "y": 160.3
+            }
+        },
+        {
+            "name": "Bar",
+            "size": 4,
+            "position": {
+                "x": 79.5,
+                "y": 130.3
+            }
+        },
+        {
+            "name": "Botany",
+            "size": 4,
+            "position": {
+                "x": 76.5,
+                "y": 13.3
+            }
+        },
+        {
+            "name": "Hydro Dam",
+            "size": 4,
+            "position": {
+                "x": 118.5,
+                "y": 76.3
+            }
+        },
+        {
+            "name": "Dormitories",
+            "size": 4,
+            "position": {
+                "x": 182.5,
+                "y": 212.3
+            }
+        },
+        {
+            "name": "Eastern Workshop",
+            "size": 4,
+            "position": {
+                "x": 210.5,
+                "y": 205.3
+            }
+        },
+        {
+            "name": "Mess Hall",
+            "size": 4,
+            "position": {
+                "x": 189.5,
+                "y": 184.3
+            }
+        },
+        {
+            "name": "Hospital",
+            "size": 4,
+            "position": {
+                "x": 159.5,
+                "y": 131.3
+            }
+        },
+        {
+            "name": "Eastern Filtration Plant",
+            "size": 4,
+            "position": {
+                "x": 194.5,
+                "y": 131.3
+            }
+        },
+        {
+            "name": "Excavation",
+            "size": 4,
+            "position": {
+                "x": 181.5,
+                "y": 76.3
+            }
+        },
+        {
+            "name": "Eastern Laboratory",
+            "size": 4,
+            "position": {
+                "x": 163.5,
+                "y": 16.3
+            }
+        }
+    ],
+    "inserts": [
+        {
+            "name": "Admin Fight (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/admin_fight-0.webp",
+            "position": {
+                "x": 64,
+                "y": 30
+            }
+        },
+        {
+            "name": "Pristine/battle Armory (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/pristine-0.webp",
+            "position": {
+                "x": 49,
+                "y": 152
+            }
+        },
+        {
+            "name": "Cave in Engineering (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/cave_in_engineering-0.webp",
+            "position": {
+                "x": 86,
+                "y": 118
+            }
+        },
+        {
+            "name": "CLF Pods (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/clfpods-0.webp",
+            "position": {
+                "x": 116,
+                "y": 119
+            },
+            "offset": {
+                "x": 0,
+                "y": 29
+            }
+        },
+        {
+            "name": "CMB dead engi (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/cmb_engi-0.webp",
+            "position": {
+                "x": 85,
+                "y": 76
+            }
+        },
+        {
+            "name": "Crashlanding SPP Alt (40%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/crashlanding-spp-alt-0.webp",
+            "position": {
+                "x": 159,
+                "y": 164
+            },
+            "offset": {
+                "x": 0,
+                "y": 26
+            }
+        },
+        {
+            "name": "Crashlanding SPP Bar (40%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/crashlanding-spp-bar-0.webp",
+            "position": {
+                "x": 69,
+                "y": 120
+            },
+            "offset": {
+                "x": 0,
+                "y": 35
+            }
+        },
+        {
+            "name": "Engineer Central Repaired (70%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/engi_central_repaired-0.webp",
+            "position": {
+                "x": 70,
+                "y": 90
+            }
+        },
+        {
+            "name": "Green River New Bridge (25%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/green_river_new_bridge-0.webp",
+            "position": {
+                "x": 183,
+                "y": 110
+            }
+        },
+        {
+            "name": "Hold Genwest (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/hold_genwest-0.webp",
+            "position": {
+                "x": 103,
+                "y": 88
+            }
+        },
+        {
+            "name": "Hydro Breakroom Hold (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/hydro_breakroom_hold-0.webp",
+            "position": {
+                "x": 105,
+                "y": 166
+            }
+        },
+        {
+            "name": "Loader dude (25%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/loaderdude-0.webp",
+            "position": {
+                "x": 97,
+                "y": 13
+            }
+        },
+        {
+            "name": "Metal Geneast (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/metal_geneast-0.webp",
+            "position": {
+                "x": 139,
+                "y": 83
+            }
+        },
+        {
+            "name": "Minievac West Research (20%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/minievac_westresearch-0.webp",
+            "position": {
+                "x": 124,
+                "y": 37
+            }
+        },
+        {
+            "name": "Purple River New Bridge (25%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/purple_river_new_bridge-0.webp",
+            "position": {
+                "x": 131,
+                "y": 170
+            }
+        },
+        {
+            "name": "Sensor Hold (50%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/sensorhold-0.webp",
+            "position": {
+                "x": 199,
+                "y": 91
+            }
+        },
+        {
+            "name": "Ship Gone (15%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/ship_gone-0.webp",
+            "position": {
+                "x": 21,
+                "y": 68
+            }
+        },
+        {
+            "name": "Civ/Corp Hold Southbridge (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/corphold-0.webp",
+            "position": {
+                "x": 152,
+                "y": 118
+            }
+        },
+        {
+            "name": "Together Surv Spawn (25%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/surv_spawn_bar-0.webp",
+            "position": {
+                "x": 72,
+                "y": 136
+            }
+        },
+        {
+            "name": "Temple Intact (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/temple_intact-0.webp",
+            "position": {
+                "x": 217,
+                "y": 94
+            }
+        },
+        {
+            "name": "Gear/Guns workshop (10%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Trijent/gear-0.webp",
+            "position": {
+                "x": 21,
+                "y": 92
+            }
+        }
+    ]
 }

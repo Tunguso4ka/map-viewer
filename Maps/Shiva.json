@@ -1,252 +1,260 @@
 {
-  "size": {
-    "x": 7104,
-    "y": 5184
-  },
-  "dimensions": {
-    "x": 7,
-    "y": 5
-  },
-  "format": "webp",
-  "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Maps-1024/Shiva",
-  "labels": [
-    {
-      "name": "LZ1",
-      "size": 12,
-      "position": {
-        "x": 18,
-        "y": 131
-      }
+    "size": {
+        "x": 7104,
+        "y": 5184
     },
-    {
-      "name": "LZ2",
-      "size": 12,
-      "position": {
-        "x": 17,
-        "y": 25
-      }
+    "dimensions": {
+        "x": 7,
+        "y": 5
     },
-    {
-      "name": "Warehouse",
-      "size": 8,
-      "position": {
-        "x": 44,
-        "y": 143
-      }
-    },
-    {
-      "name": "North Aerodrom Hangar",
-      "size": 8,
-      "position": {
-        "x": 36,
-        "y": 115
-      }
-    },
-    {
-      "name": "Junk Yard",
-      "size": 6,
-      "position": {
-        "x": 97,
-        "y": 146
-      }
-    },
-    {
-      "name": "Junk Yard",
-      "size": 6,
-      "position": {
-        "x": 114,
-        "y": 125
-      }
-    },
-    {
-      "name": "Anti-Freeze Bar",
-      "size": 8,
-      "position": {
-        "x": 103,
-        "y": 109
-      }
-    },
-    {
-      "name": "Fort Biceps",
-      "size": 4,
-      "position": {
-        "x": 124,
-        "y": 143
-      }
-    },
-    {
-      "name": "Research Habitation",
-      "size": 12,
-      "position": {
-        "x": 160,
-        "y": 121
-      }
-    },
-    {
-      "name": "Research Hab Interior",
-      "size": 6,
-      "position": {
-        "x": 188,
-        "y": 146
-      }
-    },
-    {
-      "name": "Colony Garage",
-      "size": 8,
-      "position": {
-        "x": 135,
-        "y": 79
-      }
-    },
-    {
-      "name": "Disposals",
-      "size": 6,
-      "position": {
-        "x": 191,
-        "y": 71
-      }
-    },
-    {
-      "name": "Botany",
-      "size": 8,
-      "position": {
-        "x": 100,
-        "y": 65
-      }
-    },
-    {
-      "name": "Colony Administration",
-      "size": 4,
-      "position": {
-        "x": 100,
-        "y": 82
-      }
-    },
-    {
-      "name": "Panic room",
-      "size": 6,
-      "position": {
-        "x": 100,
-        "y": 92
-      }
-    },
-    {
-      "name": "Cave Camp",
-      "size": 6,
-      "position": {
-        "x": 60,
-        "y": 73
-      }
-    },
-    {
-      "name": "Command Centre",
-      "size": 4,
-      "position": {
-        "x": 108,
-        "y": 42
-      }
-    },
-    {
-      "name": "Argentinian Research HQ",
-      "size": 4,
-      "position": {
-        "x": 46,
-        "y": 12
-      }
-    },
-    {
-      "name": "Church",
-      "size": 4,
-      "position": {
-        "x": 113,
-        "y": 28
-      }
-    },
-    {
-      "name": "Morgue",
-      "size": 4,
-      "position": {
-        "x": 124,
-        "y": 28
-      }
-    },
-    {
-      "name": "Canteen",
-      "size": 4,
-      "position": {
-        "x": 135,
-        "y": 23
-      }
-    },
-    {
-      "name": "B-Ball Court",
-      "size": 4,
-      "position": {
-        "x": 130,
-        "y": 13
-      }
-    },
-    {
-      "name": "Security",
-      "size": 6,
-      "position": {
-        "x": 150,
-        "y": 28
-      }
-    },
-    {
-      "name": "Power Substation",
-      "size": 6,
-      "position": {
-        "x": 167,
-        "y": 25
-      }
-    },
-    {
-      "name": "Aurora Medical Clinic",
-      "size": 6,
-      "position": {
-        "x": 188,
-        "y": 10
-      }
-    }
-  ],
-  "inserts": [
-    {
-      "name": "CLF Raid",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/clf_raid_shivas-0.webp",
-      "position": {
-        "x": 97,
-        "y": 97
-      },
-      "offset": {
-        "x": -1,
-        "y": 0
-      }
-    },
-    {
-      "name": "Panic Room Hold (50%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/panic_room_hold-0.webp",
-      "position": {
-        "x": 96,
-        "y": 97
-      }
-    },
-    {
-      "name": "LZ2 South Caves (30%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/builtup_lz2-south-caves-0.webp",
-      "position": {
-        "x": 4,
-        "y": 50
-      }
-    },
-    {
-      "name": "Together Surv Spawn (20%)",
-      "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/surv_spawn_church-0.webp",
-      "position": {
-        "x": 114,
-        "y": 31
-      }
-    }
-  ]
+    "format": "webp",
+    "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Maps-1024/Shiva",
+    "labels": [
+        {
+            "name": "LZ1",
+            "size": 6,
+            "position": {
+                "x": 22.5,
+                "y": 130.7
+            }
+        },
+        {
+            "name": "Warehouse",
+            "size": 4,
+            "position": {
+                "x": 51.5,
+                "y": 143.3
+            }
+        },
+        {
+            "name": "North Aerodrome Hangar",
+            "size": 4,
+            "position": {
+                "x": 45.5,
+                "y": 114.3
+            }
+        },
+        {
+            "name": "Cave Camp",
+            "size": 4,
+            "position": {
+                "x": 61.5,
+                "y": 73.3
+            }
+        },
+        {
+            "name": "LZ2",
+            "size": 6,
+            "position": {
+                "x": 21.5,
+                "y": 24.7
+            }
+        },
+        {
+            "name": "Auxiliary Generator Station",
+            "size": 4,
+            "position": {
+                "x": 44.5,
+                "y": 16.3
+            }
+        },
+        {
+            "name": "Botany",
+            "size": 4,
+            "position": {
+                "x": 103.5,
+                "y": 66.3
+            }
+        },
+        {
+            "name": "Crisis Center",
+            "size": 4,
+            "position": {
+                "x": 101.5,
+                "y": 83.3
+            }
+        },
+        {
+            "name": "Panic Room",
+            "size": 4,
+            "position": {
+                "x": 100.5,
+                "y": 93.3
+            }
+        },
+        {
+            "name": "Anti-Freeze Bar",
+            "size": 4,
+            "position": {
+                "x": 107.5,
+                "y": 108.3
+            }
+        },
+        {
+            "name": "Junk Yard",
+            "size": 4,
+            "position": {
+                "x": 116.5,
+                "y": 126.3
+            }
+        },
+        {
+            "name": "Junk Yard",
+            "size": 4,
+            "position": {
+                "x": 99.5,
+                "y": 147.3
+            }
+        },
+        {
+            "name": "Fort Biceps",
+            "size": 4,
+            "position": {
+                "x": 123.5,
+                "y": 145.3
+            }
+        },
+        {
+            "name": "Research Habitation",
+            "size": 4,
+            "position": {
+                "x": 173.5,
+                "y": 124.3
+            }
+        },
+        {
+            "name": "Research Hab Interior",
+            "size": 4,
+            "position": {
+                "x": 186.5,
+                "y": 148.3
+            }
+        },
+        {
+            "name": "Disposals",
+            "size": 4,
+            "position": {
+                "x": 193.5,
+                "y": 73.3
+            }
+        },
+        {
+            "name": "Colony Garage",
+            "size": 4,
+            "position": {
+                "x": 145.5,
+                "y": 80.3
+            }
+        },
+        {
+            "name": "Administration",
+            "size": 4,
+            "position": {
+                "x": 109.5,
+                "y": 43.3
+            }
+        },
+        {
+            "name": "Church",
+            "size": 4,
+            "position": {
+                "x": 113.5,
+                "y": 29.3
+            }
+        },
+        {
+            "name": "Morgue",
+            "size": 4,
+            "position": {
+                "x": 124.5,
+                "y": 25.3
+            }
+        },
+        {
+            "name": "Canteen",
+            "size": 4,
+            "position": {
+                "x": 136.5,
+                "y": 20.3
+            }
+        },
+        {
+            "name": "B-Ball Court",
+            "size": 4,
+            "position": {
+                "x": 129.5,
+                "y": 14.3
+            }
+        },
+        {
+            "name": "Security",
+            "size": 4,
+            "position": {
+                "x": 152.5,
+                "y": 30.3
+            }
+        },
+        {
+            "name": "Power Substation",
+            "size": 4,
+            "position": {
+                "x": 172.5,
+                "y": 24.3
+            }
+        },
+        {
+            "name": "Underground Security Armory",
+            "size": 4,
+            "position": {
+                "x": 157.5,
+                "y": 9.3
+            }
+        },
+        {
+            "name": "Aurora Medical Clinic",
+            "size": 4,
+            "position": {
+                "x": 184.5,
+                "y": 16.3
+            }
+        }
+    ],
+    "inserts": [
+        {
+            "name": "CLF Raid",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/clf_raid_shivas-0.webp",
+            "position": {
+                "x": 97,
+                "y": 97
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            }
+        },
+        {
+            "name": "Panic Room Hold (50%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/panic_room_hold-0.webp",
+            "position": {
+                "x": 96,
+                "y": 97
+            }
+        },
+        {
+            "name": "LZ2 South Caves (30%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/builtup_lz2-south-caves-0.webp",
+            "position": {
+                "x": 4,
+                "y": 50
+            }
+        },
+        {
+            "name": "Together Surv Spawn (20%)",
+            "url": "https://raw.githubusercontent.com/Tunguso4ka/rmc14_maps/refs/heads/master/Inserts/Shiva/surv_spawn_church-0.webp",
+            "position": {
+                "x": 114,
+                "y": 31
+            }
+        }
+    ]
 }
